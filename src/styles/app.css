@@ -1474,7 +1474,7 @@ html[lang="ur"] .footer-grid h3 {
   align-items: center;
   min-height: 2.25rem;
   padding: 0.4rem 0.95rem;
-  border-radius: 999px;
+  border-radius: 0.45rem;
   border: 1px solid rgba(212, 175, 55, 0.65);
   background: linear-gradient(180deg, #f0d78a, #d4af37);
   color: #1a1408;

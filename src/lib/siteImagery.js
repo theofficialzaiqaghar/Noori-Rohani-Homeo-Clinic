@@ -14,7 +14,7 @@ export const SITE_IMAGES = {
   about: "/assets/img/sections/new-founder.jpg",
   careTeam: "/assets/img/sections/care-team.jpg",
   consultation: "/assets/img/sections/consultation.jpg",
-  education: "/assets/img/sections/education.jpg",
+  education: "/assets/img/sections/free-schooling-education.jpg",
   /* Herbal & natural care */
   herbal: "/assets/img/slider/slide-herbal.webp",
   /* Homeopathic care section + hubs */
@@ -28,6 +28,10 @@ export const SITE_IMAGES = {
   spiritualRohaniIlaj: "/assets/img/sections/roohani-ilaj.jpg",
   spiritualQuranTeaching: "/assets/img/sections/quran-teaching.jpg",
   spiritualNikahKhawan: "/assets/img/sections/nikah-khawan.jpg",
+  spiritualMadarsa: "/assets/img/sections/madarsa.jpg",
+  spiritualFreeSchooling: "/assets/img/sections/free-schooling-education.jpg",
+  spiritualNazimEAla: "/assets/img/sections/nazim-e-ala.jpg",
+  spiritualResearchCouncil: "/assets/img/sections/international-research-council.jpg",
   /* Islamic & spiritual / educational section + spiritual slide */
   spiritual: "/assets/img/slider/slide-spiritual.png",
   mehfil: "/assets/img/sections/monthly-mehfil.webp",

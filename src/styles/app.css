@@ -1425,14 +1425,23 @@ html[lang="ur"] .footer-grid h3 {
 }
 
 .footer-hours__list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75rem 1rem;
   font-size: var(--text-sm);
+}
+
+.footer-hours__list li > span:first-child {
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .footer-hours__list strong {
   font-weight: 700;
+  text-align: end;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 .footer-credit {

@@ -42,7 +42,11 @@ export const SPIRITUAL_BANNER_CHIPS = {
 const SPIRITUAL_IMAGE_KEYS = {
   "rohani-ilaj": "spiritualRohaniIlaj",
   "quran-teaching": "spiritualQuranTeaching",
+  madarsa: "spiritualMadarsa",
   "nikah-khawan": "spiritualNikahKhawan",
+  "free-schooling-education": "spiritualFreeSchooling",
+  "nazim-e-ala-ulama-mashaikh": "spiritualNazimEAla",
+  "international-research-center": "spiritualResearchCouncil",
 };
 
 export const SPIRITUAL_SERVICES = SPIRITUAL_SERVICE_SLUGS.map((slug) => ({

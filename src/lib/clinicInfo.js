@@ -14,8 +14,8 @@ export const CLINIC_BRANCH_LIAQUATABAD_ADDRESS_EN = "Liaquatabad Town, Karachi, 
 export const CLINIC_BRANCH_LIAQUATABAD_ADDRESS_UR = "لیاقت آباد ٹاؤن، کراچی، پاکستان";
 
 /** Shared timing note — Maghrib shifts with season */
-export const CLINIC_HOURS_NOTE_EN = "After Maghrib prayer · 2 hours only";
-export const CLINIC_HOURS_NOTE_UR = "نمازِ مغرب کے بعد · صرف 2 گھنٹے";
+export const CLINIC_HOURS_NOTE_EN = "After Maghrib · 2 hrs only";
+export const CLINIC_HOURS_NOTE_UR = "مغرب کے بعد · صرف 2 گھنٹے";
 
 /** Day-by-day clinic hours (English). */
 export const CLINIC_HOURS_DAYS_EN = [

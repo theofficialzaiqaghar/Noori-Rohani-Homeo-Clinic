@@ -3,12 +3,6 @@ import { useI18n } from "../providers/I18nProvider";
 import { SectionVisual } from "../components/SectionVisual";
 
 const ITEMS = ["quran", "madrasa", "freeSchool", "darUlUloom", "nikkah", "mehfil"];
-const COUNTERS = [
-  { value: "450", key: "students" },
-  { value: "18", key: "years" },
-  { value: "12", key: "teachers" },
-  { value: "6", key: "programmes" },
-];
 
 export function EducationSection() {
   const { t } = useI18n();
@@ -19,17 +13,6 @@ export function EducationSection() {
       <div className="shell split-section__grid" ref={ref}>
         <div className="split-section__visual" data-reveal-item>
           <SectionVisual imageKey="education" alt="" className="split-section__photo" />
-          <aside className="stats-panel stats-panel--overlay" data-reveal-item>
-            <p className="stats-panel__note">{t("home.counters.note")}</p>
-            <dl className="stats-panel__grid">
-              {COUNTERS.map((counter) => (
-                <div key={counter.key}>
-                  <dt className="stats-panel__value">{counter.value}</dt>
-                  <dd>{t(`home.counters.${counter.key}`)}</dd>
-                </div>
-              ))}
-            </dl>
-          </aside>
         </div>
         <div className="split-section__content">
           <p className="section-head__kicker" data-reveal-item>

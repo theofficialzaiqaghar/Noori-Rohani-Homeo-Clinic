@@ -199,7 +199,9 @@ export default function UmrahPackagePage() {
                   <li>
                     Email: <a href={`mailto:${CLINIC_EMAIL}`}>{CLINIC_EMAIL}</a>
                   </li>
-                  <li>Address: {CLINIC_ADDRESS_EN}</li>
+                  <li>
+                    Address: {CLINIC_ADDRESS_EN} (Surjani) · Liaquatabad Town, Karachi
+                  </li>
                 </ul>
               </div>
               <UmrahInquiryForm />

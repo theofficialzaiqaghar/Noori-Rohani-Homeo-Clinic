@@ -39,9 +39,15 @@ export const SPIRITUAL_BANNER_CHIPS = {
   ],
 };
 
+const SPIRITUAL_IMAGE_KEYS = {
+  "rohani-ilaj": "spiritualRohaniIlaj",
+  "quran-teaching": "spiritualQuranTeaching",
+  "nikah-khawan": "spiritualNikahKhawan",
+};
+
 export const SPIRITUAL_SERVICES = SPIRITUAL_SERVICE_SLUGS.map((slug) => ({
   slug,
   icon: SPIRITUAL_ICONS[slug] || "icon-star",
-  imageKey: "rohani",
+  imageKey: SPIRITUAL_IMAGE_KEYS[slug] || "rohani",
   chips: SPIRITUAL_BANNER_CHIPS[slug] || [],
 }));

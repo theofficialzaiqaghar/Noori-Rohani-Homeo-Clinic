@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Evening consultations Sunday–Thursday, 7–9 PM. Friday & Saturday closed.",
+    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad.",
     "ogTitle": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Evening consultations Sunday–Thursday, 7–9 PM. Friday & Saturday closed."
+    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad."
   },
   "topbar": {
     "phone": "0314-1000717",
     "phoneAria": "Call clinic",
     "whatsapp": "WhatsApp",
     "whatsappAria": "Chat on WhatsApp",
-    "hours": "Sun–Thu: 7:00 PM – 9:00 PM · Fri & Sat: Closed"
+    "hours": "Mon · Tue · Thu — after Maghrib · 2 hrs"
   },
   "lang": {
     "switcher": "Language",
@@ -108,7 +108,7 @@
       "whatsapp": "0314-1000717",
       "emailLabel": "Email",
       "hoursLabel": "Clinic timings",
-      "hours": "Sunday: 7:00 PM – 9:00 PM · Monday: 7:00 PM – 9:00 PM · Tuesday: 7:00 PM – 9:00 PM · Wednesday: 7:00 PM – 9:00 PM · Thursday: 7:00 PM – 9:00 PM · Friday: Closed · Saturday: Closed"
+      "hours": "Mon · Tue · Thu — After Maghrib prayer · 2 hours only"
     },
     "nav": {
       "quickLinks": "Footer quick links",
@@ -448,11 +448,11 @@
     "contact": {
       "label": "Get in touch",
       "title": "Tell us how we can help",
-      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Sun–Thu: 7:00 PM – 9:00 PM · Fri & Sat: Closed). For urgent spiritual matters, please phone rather than wait on a reply.",
+      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Mon · Tue · Thu — after Maghrib · 2 hrs). For urgent spiritual matters, please phone rather than wait on a reply.",
       "aside": {
         "phone": "Phone: 0314-1000717",
         "address": "Plot No. CI-05, Moon Arcade, Flat, Sector L-1, Makkah Hotel, Chai Chowrangi, Surjani Town, Karachi, Pakistan.",
-        "hours": "Sunday: 7:00 PM – 9:00 PM · Monday: 7:00 PM – 9:00 PM · Tuesday: 7:00 PM – 9:00 PM · Wednesday: 7:00 PM – 9:00 PM · Thursday: 7:00 PM – 9:00 PM · Friday: Closed · Saturday: Closed",
+        "hours": "Mon · Tue · Thu — After Maghrib prayer · 2 hours only",
         "whatsapp": "WhatsApp: 0314-1000717"
       }
     },

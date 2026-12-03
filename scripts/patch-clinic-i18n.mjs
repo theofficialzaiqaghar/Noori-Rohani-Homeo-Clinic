@@ -51,7 +51,7 @@ const UR = {
 };
 
 function CLINIC_HOURS_SHORT_EN_PHRASE() {
-  return "Evening consultations Sunday–Thursday, 7–9 PM. Friday & Saturday closed.";
+  return "Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad.";
 }
 
 function patch(file, lang) {

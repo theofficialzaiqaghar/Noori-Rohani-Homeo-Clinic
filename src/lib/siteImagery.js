@@ -23,8 +23,11 @@ export const SITE_IMAGES = {
   homeoTube: "/assets/img/homeopathy/tube.png",
   homeoPills: "/assets/img/homeopathy/pills.png",
 
-  /* Roohani Ilaj section */
-  rohani: "/assets/img/sections/spiritual.avif",
+  /* Roohani Ilaj section + spiritual service pages */
+  rohani: "/assets/img/sections/roohani-ilaj.jpg",
+  spiritualRohaniIlaj: "/assets/img/sections/roohani-ilaj.jpg",
+  spiritualQuranTeaching: "/assets/img/sections/quran-teaching.jpg",
+  spiritualNikahKhawan: "/assets/img/sections/nikah-khawan.jpg",
   /* Islamic & spiritual / educational section + spiritual slide */
   spiritual: "/assets/img/slider/slide-spiritual.png",
   mehfil: "/assets/img/sections/monthly-mehfil.webp",

@@ -1,11 +1,10 @@
 import { Link } from "react-router-dom";
 import { useI18n } from "../providers/I18nProvider";
 import {
+  CLINIC_BRANCHES,
   CLINIC_HOURS_DAYS_EN,
   CLINIC_HOURS_DAYS_UR,
   CLINIC_NAME,
-  CLINIC_ADDRESS_EN,
-  CLINIC_ADDRESS_UR,
   CLINIC_PHONE_DISPLAY,
   CLINIC_PHONE_E164,
   CLINIC_WHATSAPP,
@@ -20,7 +19,6 @@ import { Button } from "./Button";
 
 export function SiteFooter() {
   const { t, lang } = useI18n();
-  const address = lang === "ur" ? CLINIC_ADDRESS_UR : CLINIC_ADDRESS_EN;
   const hoursDays = lang === "ur" ? CLINIC_HOURS_DAYS_UR : CLINIC_HOURS_DAYS_EN;
   const telHref = `tel:${CLINIC_PHONE_E164.replace(/\s/g, "")}`;
   const waHref = `https://wa.me/${CLINIC_WHATSAPP}`;
@@ -152,9 +150,6 @@ export function SiteFooter() {
             <strong>{CLINIC_NAME}</strong>
           </p>
           <p>
-            {t("footer.contact.addressLabel")}: {address}
-          </p>
-          <p>
             {t("footer.contact.phoneLabel")}: <a href={telHref}>{CLINIC_PHONE_DISPLAY}</a>
           </p>
           <p>
@@ -163,6 +158,20 @@ export function SiteFooter() {
               {CLINIC_PHONE_DISPLAY}
             </a>
           </p>
+          <div className="footer-hours">
+            <p className="footer-hours__label">{lang === "ur" ? "برانچز" : "Branches"}</p>
+            <ul className="contact-branches__list">
+              {CLINIC_BRANCHES.map((branch) => (
+                <li key={branch.id}>
+                  <strong>{lang === "ur" ? branch.nameUr : branch.nameEn}</strong>
+                  <span>{lang === "ur" ? branch.addressUr : branch.addressEn}</span>
+                  <a href={branch.mapUrl} rel="noopener noreferrer">
+                    {lang === "ur" ? "گوگل میپس" : "Google Maps"}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
           <div className="footer-hours">
             <p className="footer-hours__label">{t("footer.contact.hoursLabel")}</p>
             <ul className="footer-hours__list">

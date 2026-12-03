@@ -1,7 +1,7 @@
 import { CLINIC_PHONE_DISPLAY, CLINIC_PHONE_E164, CLINIC_WHATSAPP } from "./clinicInfo.js";
 
-/** 20 Days Umrah Package — Noor e Qosayn Travel & Tour (hosted on clinic site). */
-export const UMRAH_OPERATOR = "Noor e Qosayn Travel & Tour";
+/** 20 Days Umrah Package — Nooray Qosayn Office (hosted on clinic site). */
+export const UMRAH_OPERATOR = "Nooray Qosayn Office";
 
 export const UMRAH_PACKAGE = {
   slug: "20-days",

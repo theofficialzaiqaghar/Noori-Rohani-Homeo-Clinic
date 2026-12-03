@@ -2,11 +2,9 @@ import { useI18n } from "../providers/I18nProvider";
 import { Icon } from "./Icon";
 import { Button } from "./Button";
 import {
-  CLINIC_ADDRESS_EN,
-  CLINIC_ADDRESS_UR,
+  CLINIC_BRANCHES,
   CLINIC_HOURS_DAYS_EN,
   CLINIC_HOURS_DAYS_UR,
-  CLINIC_MAP_URL,
   CLINIC_NAME,
   CLINIC_PHONE_DISPLAY,
   CLINIC_PHONE_E164,
@@ -16,7 +14,6 @@ import {
 export function ContactDetails({ variant = "compact" }) {
   const { t, lang } = useI18n();
   const isPage = variant === "page";
-  const address = lang === "ur" ? CLINIC_ADDRESS_UR : CLINIC_ADDRESS_EN;
   const hoursDays = lang === "ur" ? CLINIC_HOURS_DAYS_UR : CLINIC_HOURS_DAYS_EN;
   const telHref = `tel:${CLINIC_PHONE_E164.replace(/\s/g, "")}`;
 
@@ -39,15 +36,29 @@ export function ContactDetails({ variant = "compact" }) {
       href: `https://wa.me/${CLINIC_WHATSAPP}`,
       external: true,
     },
-    {
-      icon: "icon-location",
-      label: t("footer.contact.addressLabel"),
-      value: address,
-      href: CLINIC_MAP_URL,
-      external: true,
-      linkLabel: lang === "ur" ? "گوگل میپس" : "Google Maps",
-    },
   ];
+
+  const branchesBlock = (
+    <div className="contact-branches">
+      <p className="contact-hours__label">
+        <strong>{lang === "ur" ? "برانچز" : "Branches"}</strong>
+      </p>
+      <ul className="contact-branches__list">
+        {CLINIC_BRANCHES.map((branch) => (
+          <li key={branch.id}>
+            <strong>{lang === "ur" ? branch.nameUr : branch.nameEn}</strong>
+            <span>{lang === "ur" ? branch.addressUr : branch.addressEn}</span>
+            <span>
+              {lang === "ur" ? branch.daysUr : branch.daysEn} — {lang === "ur" ? branch.hoursUr : branch.hoursEn}
+            </span>
+            <a href={branch.mapUrl} rel="noopener noreferrer">
+              {lang === "ur" ? "گوگل میپس" : "Google Maps"}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 
   const hoursBlock = (
     <div className="contact-hours">
@@ -84,6 +95,7 @@ export function ContactDetails({ variant = "compact" }) {
             )}
           </li>
         ))}
+        <li className="contact-grid__meta-item contact-grid__meta-item--hours">{branchesBlock}</li>
         <li className="contact-grid__meta-item contact-grid__meta-item--hours">{hoursBlock}</li>
       </ul>
     );
@@ -115,6 +127,12 @@ export function ContactDetails({ variant = "compact" }) {
         ))}
         <li className="contact-details__item">
           <span className="contact-details__icon" aria-hidden="true">
+            <Icon name="icon-location" />
+          </span>
+          <div>{branchesBlock}</div>
+        </li>
+        <li className="contact-details__item">
+          <span className="contact-details__icon" aria-hidden="true">
             <Icon name="icon-clock" />
           </span>
           <div>{hoursBlock}</div>
@@ -126,9 +144,6 @@ export function ContactDetails({ variant = "compact" }) {
         </Button>
         <Button as="a" variant="ghost" href={`https://wa.me/${CLINIC_WHATSAPP}`} rel="noopener noreferrer">
           {t("footer.cta.whatsapp")}
-        </Button>
-        <Button as="a" variant="ghost" href={CLINIC_MAP_URL} rel="noopener noreferrer">
-          {lang === "ur" ? "نقشہ کھولیں" : "Open map"}
         </Button>
       </div>
     </div>

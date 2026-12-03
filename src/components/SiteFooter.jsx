@@ -179,12 +179,18 @@ export function SiteFooter() {
             <Link to="/contact">{t("footer.legal.terms")}</Link>
           </nav>
         </div>
-        <p className="shell footer-credit">
-          Design and development by{" "}
-          <a href="https://premiumdevelopers.com" rel="noopener noreferrer">
-            Premium Developers
-          </a>
-        </p>
+        <div className="footer-credit">
+          <div className="shell footer-credit__inner">
+            <span className="footer-credit__label">Design &amp; development by</span>
+            <a
+              className="footer-credit__brand"
+              href="https://premiumdevelopers.com"
+              rel="noopener noreferrer"
+            >
+              Premium Developers
+            </a>
+          </div>
+        </div>
       </div>
     </footer>
   );

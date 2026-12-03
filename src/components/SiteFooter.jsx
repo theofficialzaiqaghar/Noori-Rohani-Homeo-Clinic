@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { useI18n } from "../providers/I18nProvider";
 import {
-  CLINIC_BRANCHES,
   CLINIC_HOURS_DAYS_EN,
   CLINIC_HOURS_DAYS_UR,
   CLINIC_NAME,
@@ -158,20 +157,6 @@ export function SiteFooter() {
               {CLINIC_PHONE_DISPLAY}
             </a>
           </p>
-          <div className="footer-hours">
-            <p className="footer-hours__label">{lang === "ur" ? "برانچز" : "Branches"}</p>
-            <ul className="contact-branches__list">
-              {CLINIC_BRANCHES.map((branch) => (
-                <li key={branch.id}>
-                  <strong>{lang === "ur" ? branch.nameUr : branch.nameEn}</strong>
-                  <span>{lang === "ur" ? branch.addressUr : branch.addressEn}</span>
-                  <a href={branch.mapUrl} rel="noopener noreferrer">
-                    {lang === "ur" ? "گوگل میپس" : "Google Maps"}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
           <div className="footer-hours">
             <p className="footer-hours__label">{t("footer.contact.hoursLabel")}</p>
             <ul className="footer-hours__list">

@@ -154,10 +154,6 @@ export function SiteHeader({ overlay = false, className = "" }) {
             </a>
           </div>
           <div className="topbar__group">
-            <span className="topbar__hours">
-              <Icon name="icon-clock" />
-              {t("topbar.hours")}
-            </span>
             <div className="lang" role="group" aria-label={t("lang.switcher")}>
               {["en", "ur"].map((code) => (
                 <button

@@ -35,7 +35,7 @@ const EN = {
 
 const UR = {
   metaDescription:
-    "نوری روحانی ہومیو کلینک، سرجانی ٹاؤن کراچی — سرجانی: پیر اور جمعرات؛ لیاقت آباد: اتوار اور بدھ، مغرب کے بعد۔",
+    "نوری روحانی ہومیو کلینک، سرجانی ٹاؤن کراچی — لیاقت آباد: اتوار اور بدھ شام 6–9 بجے؛ سرجانی: پیر اور جمعرات شام 7–9 بجے۔",
   topbarPhone: CLINIC_PHONE_DISPLAY,
   topbarHours: CLINIC_HOURS_TOPBAR_UR,
   footerPhone: CLINIC_PHONE_DISPLAY,
@@ -51,12 +51,14 @@ const UR = {
 };
 
 function CLINIC_HOURS_SHORT_EN_PHRASE() {
-  return "Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours.";
+  return "Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.";
 }
 
 function patch(file, lang) {
   const data = JSON.parse(readFileSync(file, "utf8"));
   const copy = lang === "en" ? EN : UR;
+
+  replaceTimingText(data, lang);
 
   data.meta.description = copy.metaDescription;
   data.meta.ogDescription = copy.metaDescription;
@@ -131,6 +133,46 @@ function patch(file, lang) {
   };
 
   writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`, "utf8");
+}
+
+function replaceTimingText(value, lang) {
+  if (typeof value === "string") {
+    return value
+      .replaceAll(
+        "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+        "Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
+      )
+      .replaceAll(
+        "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours",
+        "Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM",
+      )
+      .replaceAll(
+        "after Maghrib prayer · 2 hours",
+        "Liaquatabad 6 PM–9 PM | Surjani 7 PM–9 PM",
+      )
+      .replaceAll("after Maghrib, 2 hours", "Liaquatabad 6 PM–9 PM | Surjani 7 PM–9 PM")
+      .replaceAll("After Maghrib · 2 hrs only", "Liaquatabad 6 PM–9 PM | Surjani 7 PM–9 PM")
+      .replaceAll(
+        "مغرب کے بعد 2 گھنٹے",
+        "لیاقت آباد شام 6–9 بجے؛ سرجانی شام 7–9 بجے",
+      )
+      .replaceAll(
+        "مغرب کے بعد",
+        "لیاقت آباد شام 6–9 بجے؛ سرجانی شام 7–9 بجے",
+      );
+  }
+  if (Array.isArray(value)) {
+    for (let index = 0; index < value.length; index += 1) {
+      value[index] = replaceTimingText(value[index], lang);
+    }
+    return value;
+  }
+  if (value && typeof value === "object") {
+    for (const [key, child] of Object.entries(value)) {
+      value[key] = replaceTimingText(child, lang);
+    }
+  }
+  return value;
 }
 
 patch(join(root, "assets", "i18n", "en.json"), "en");

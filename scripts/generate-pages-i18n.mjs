@@ -164,7 +164,7 @@ function faqBlockEn(topic) {
   return {
     one: {
       q: `How do I request ${topic}?`,
-      a: "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM.",
+      a: "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
     },
     two: {
       q: "Is this medical advice on the website?",
@@ -197,14 +197,14 @@ function faqBlockUr(topic) {
 function homeoItem(slug, enTitle, urTitle) {
   const extra = HOMEOPATHY_DETAIL[slug] || {};
   const consultEn =
-    "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.";
-  const consultUr = "سرجانی ٹاؤن کلینک — 0314-1000717 پر فون یا واٹس ایپ (اتوار–جمعرات شام 7–9 بجے)۔";
+    "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.";
+  const consultUr = "سرجانی: پیر اور جمعرات؛ لیاقت آباد: اتوار اور بدھ — مغرب کے بعد 2 گھنٹے۔ رابطہ: 0314-1000717";
   return {
     en: {
       title: enTitle,
       summary: `Homeopathic consultation for ${enTitle.toLowerCase()}. General information only — not medical advice.`,
       documentTitle: `${enTitle} — Homeopathy | Noori Roohani Homeo Clinic`,
-      metaDescription: `${enTitle} at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.`,
+      metaDescription: `${enTitle} at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.`,
       imageAlt: `${enTitle} — consultation at Noori Roohani Homeo Clinic`,
       overview: extra.overview || `Consultation for ${enTitle.toLowerCase()} at the clinic.`,
       approach: extra.approach || "History-led homeopathic care with follow-up when needed.",
@@ -252,7 +252,8 @@ function spiritualItem(slug, enTitle, urTitle) {
         slug === "international-research-center"
           ? "International Research Council with Dr. Ahmed Hassan Al-Mujadidi — Vice President, Seerat Research Foundation."
           : `${enTitle} at Noori Roohani Homeo Clinic with respect, privacy, and community care.`,
-      documentTitle: `${enTitle} | Noori Roohani Homeo Clinic`,      metaDescription: `${enTitle} in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.`,
+      documentTitle: `${enTitle} | Noori Roohani Homeo Clinic`,
+      metaDescription: `${enTitle} in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.`,
       imageAlt: `${enTitle} — Noori Roohani Homeo Clinic`,
       overview:
         slug === "international-research-center"
@@ -554,7 +555,7 @@ function buildPages(lang) {
           title: "Professional, private, and local",
           lede: "Verified clinic details — no invented statistics.",
           items: {
-            one: { title: "Evening appointments", text: "Sunday–Thursday, 7:00–9:00 PM at Surjani Town — easy for working families." },
+            one: { title: "Evening appointments", text: "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours." },
             two: { title: "Clear contact", text: "Phone and WhatsApp 0314-1000717 during clinic hours." },
             three: { title: "Respect in spiritual care", text: "Roohani and Islamic services handled with privacy — no sensational claims." },
             four: { title: "Follow-up care", text: "Homeopathic cases include follow-up visits when your doctor advises." },
@@ -573,7 +574,7 @@ function buildPages(lang) {
           label: "FAQ",
           title: "Common questions",
           one: { q: "Where is the clinic?", a: "Plot No. CI-05, Moon Arcade, Sector L-1, Near Makkah Hotel, Surjani Town, Karachi." },
-          two: { q: "What are clinic hours?", a: "Sunday–Thursday, 7:00–9:00 PM. Friday and Saturday closed." },
+          two: { q: "What are clinic hours?", a: "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours. Other days closed." },
           three: { q: "How do I book?", a: "Use the contact page, call 0314-1000717, or WhatsApp during open hours." },
           four: { q: "Are products sold online?", a: "Herbal products are listed for information — confirm price and stock by phone or at the clinic." },
           five: { q: "Is emergency care available here?", a: "This is an evening clinic. Use hospital emergency services for urgent medical emergencies." },

@@ -65,8 +65,8 @@ function ContactPageMain() {
             </h2>
             <p className="split-section__lede">
               {lang === "ur"
-                ? "پیر · منگل · جمعرات — نمازِ مغرب کے بعد · دونوں برانچز پر صرف 2 گھنٹے"
-                : "Monday · Tuesday · Thursday — after Maghrib prayer · 2 hours only at both branches."}
+                ? "سرجانی: پیر · جمعرات | لیاقت آباد: اتوار · بدھ — مغرب کے بعد · صرف 2 گھنٹے"
+                : "Surjani: Monday · Thursday | Liaquatabad: Sunday · Wednesday — after Maghrib prayer · 2 hours."}
             </p>
           </header>
           <div className="contact-page__maps-grid">

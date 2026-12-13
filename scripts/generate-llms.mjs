@@ -20,7 +20,9 @@ const body = `# Noori Roohani Homeo Clinic
 - Website: ${base}/
 - Address: ${CLINIC_ADDRESS_EN}
 - Phone / WhatsApp: ${CLINIC_PHONE_DISPLAY}
-- Hours: Sunday–Thursday 7:00 PM – 9:00 PM; Friday and Saturday closed
+- Surjani clinic days: Monday and Thursday — after Maghrib, 2 hours
+- Liaquatabad clinic days: Sunday and Wednesday — after Maghrib, 2 hours
+- Other days: Closed
 
 ## Main pages
 

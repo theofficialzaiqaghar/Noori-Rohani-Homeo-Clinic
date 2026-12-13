@@ -19,34 +19,34 @@ export const CLINIC_HOURS_NOTE_UR = "مغرب کے بعد · صرف 2 گھنٹے
 
 /** Day-by-day clinic hours (English). */
 export const CLINIC_HOURS_DAYS_EN = [
-  { day: "Sunday", hours: "Closed" },
-  { day: "Monday", hours: CLINIC_HOURS_NOTE_EN },
-  { day: "Tuesday", hours: CLINIC_HOURS_NOTE_EN },
-  { day: "Wednesday", hours: "Closed" },
-  { day: "Thursday", hours: CLINIC_HOURS_NOTE_EN },
+  { day: "Sunday", hours: `Liaquatabad — ${CLINIC_HOURS_NOTE_EN}` },
+  { day: "Monday", hours: `Surjani — ${CLINIC_HOURS_NOTE_EN}` },
+  { day: "Tuesday", hours: "Closed" },
+  { day: "Wednesday", hours: `Liaquatabad — ${CLINIC_HOURS_NOTE_EN}` },
+  { day: "Thursday", hours: `Surjani — ${CLINIC_HOURS_NOTE_EN}` },
   { day: "Friday", hours: "Closed" },
   { day: "Saturday", hours: "Closed" },
 ];
 
 export const CLINIC_HOURS_DAYS_UR = [
-  { day: "اتوار", hours: "بند" },
-  { day: "پیر", hours: CLINIC_HOURS_NOTE_UR },
-  { day: "منگل", hours: CLINIC_HOURS_NOTE_UR },
-  { day: "بدھ", hours: "بند" },
-  { day: "جمعرات", hours: CLINIC_HOURS_NOTE_UR },
+  { day: "اتوار", hours: `لیاقت آباد — ${CLINIC_HOURS_NOTE_UR}` },
+  { day: "پیر", hours: `سرجانی — ${CLINIC_HOURS_NOTE_UR}` },
+  { day: "منگل", hours: "بند" },
+  { day: "بدھ", hours: `لیاقت آباد — ${CLINIC_HOURS_NOTE_UR}` },
+  { day: "جمعرات", hours: `سرجانی — ${CLINIC_HOURS_NOTE_UR}` },
   { day: "جمعہ", hours: "بند" },
   { day: "ہفتہ", hours: "بند" },
 ];
 
-export const CLINIC_HOURS_EN = `Mon · Tue · Thu — ${CLINIC_HOURS_NOTE_EN}`;
-export const CLINIC_HOURS_UR = `پیر · منگل · جمعرات — ${CLINIC_HOURS_NOTE_UR}`;
+export const CLINIC_HOURS_EN = `Surjani: Mon · Thu | Liaquatabad: Sun · Wed — ${CLINIC_HOURS_NOTE_EN}`;
+export const CLINIC_HOURS_UR = `سرجانی: پیر · جمعرات | لیاقت آباد: اتوار · بدھ — ${CLINIC_HOURS_NOTE_UR}`;
 
 /** Shorter line for topbar */
-export const CLINIC_HOURS_TOPBAR_EN = "Mon · Tue · Thu — after Maghrib · 2 hrs";
-export const CLINIC_HOURS_TOPBAR_UR = "پیر · منگل · جمعرات — مغرب کے بعد · 2 گھنٹے";
+export const CLINIC_HOURS_TOPBAR_EN = "Surjani: Mon & Thu | Liaquatabad: Sun & Wed";
+export const CLINIC_HOURS_TOPBAR_UR = "سرجانی: پیر و جمعرات | لیاقت آباد: اتوار و بدھ";
 
-export const CLINIC_HOURS_SHORT_EN = "Mon–Tue–Thu after Maghrib";
-export const CLINIC_HOURS_SHORT_UR = "پیر–منگل–جمعرات مغرب کے بعد";
+export const CLINIC_HOURS_SHORT_EN = "Surjani Mon & Thu; Liaquatabad Sun & Wed";
+export const CLINIC_HOURS_SHORT_UR = "سرجانی پیر و جمعرات؛ لیاقت آباد اتوار و بدھ";
 
 export const CLINIC_CITY = "Karachi";
 export const CLINIC_AREA = "Surjani Town";
@@ -84,8 +84,8 @@ export const CLINIC_BRANCHES = [
     id: "surjani",
     nameEn: "Surjani Town Branch",
     nameUr: "سرجانی ٹاؤن برانچ",
-    daysEn: "Monday · Tuesday · Thursday",
-    daysUr: "پیر · منگل · جمعرات",
+    daysEn: "Monday · Thursday",
+    daysUr: "پیر · جمعرات",
     hoursEn: CLINIC_HOURS_NOTE_EN,
     hoursUr: CLINIC_HOURS_NOTE_UR,
     addressEn: CLINIC_ADDRESS_EN,
@@ -97,8 +97,8 @@ export const CLINIC_BRANCHES = [
     id: "liaquatabad",
     nameEn: "Liaquatabad Branch",
     nameUr: "لیاقت آباد برانچ",
-    daysEn: "Monday · Tuesday · Thursday",
-    daysUr: "پیر · منگل · جمعرات",
+    daysEn: "Sunday · Wednesday",
+    daysUr: "اتوار · بدھ",
     hoursEn: CLINIC_HOURS_NOTE_EN,
     hoursUr: CLINIC_HOURS_NOTE_UR,
     addressEn: CLINIC_BRANCH_LIAQUATABAD_ADDRESS_EN,

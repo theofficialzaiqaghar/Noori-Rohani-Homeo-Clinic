@@ -35,7 +35,7 @@ const EN = {
 
 const UR = {
   metaDescription:
-    "نوری روحانی ہومیو کلینک، سرجانی ٹاؤن کراچی — روحانی علاج، ہومیوپathic اور جڑی بوٹیاں۔ اتوار–جمعرات شام 7–9 بجے۔",
+    "نوری روحانی ہومیو کلینک، سرجانی ٹاؤن کراچی — سرجانی: پیر اور جمعرات؛ لیاقت آباد: اتوار اور بدھ، مغرب کے بعد۔",
   topbarPhone: CLINIC_PHONE_DISPLAY,
   topbarHours: CLINIC_HOURS_TOPBAR_UR,
   footerPhone: CLINIC_PHONE_DISPLAY,
@@ -51,7 +51,7 @@ const UR = {
 };
 
 function CLINIC_HOURS_SHORT_EN_PHRASE() {
-  return "Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad.";
+  return "Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours.";
 }
 
 function patch(file, lang) {

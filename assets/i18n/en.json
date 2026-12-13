@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad.",
+    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours.",
     "ogTitle": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Monday, Tuesday, Thursday — after Maghrib prayer · 2 hours. Two branches: Surjani Town & Liaquatabad."
+    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours."
   },
   "topbar": {
     "phone": "0314-1000717",
     "phoneAria": "Call clinic",
     "whatsapp": "WhatsApp",
     "whatsappAria": "Chat on WhatsApp",
-    "hours": "Mon · Tue · Thu — after Maghrib · 2 hrs"
+    "hours": "Surjani: Mon & Thu | Liaquatabad: Sun & Wed"
   },
   "lang": {
     "switcher": "Language",
@@ -108,7 +108,7 @@
       "whatsapp": "0314-1000717",
       "emailLabel": "Email",
       "hoursLabel": "Clinic timings",
-      "hours": "Mon · Tue · Thu — After Maghrib · 2 hrs only"
+      "hours": "Surjani: Mon · Thu | Liaquatabad: Sun · Wed — After Maghrib · 2 hrs only"
     },
     "nav": {
       "quickLinks": "Footer quick links",
@@ -448,11 +448,11 @@
     "contact": {
       "label": "Get in touch",
       "title": "Tell us how we can help",
-      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Mon · Tue · Thu — after Maghrib · 2 hrs). For urgent spiritual matters, please phone rather than wait on a reply.",
+      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Surjani: Mon & Thu | Liaquatabad: Sun & Wed). For urgent spiritual matters, please phone rather than wait on a reply.",
       "aside": {
         "phone": "Phone: 0314-1000717",
         "address": "Plot No. CI-05, Moon Arcade, Flat, Sector L-1, Makkah Hotel, Chai Chowrangi, Surjani Town, Karachi, Pakistan.",
-        "hours": "Mon · Tue · Thu — After Maghrib · 2 hrs only",
+        "hours": "Surjani: Mon · Thu | Liaquatabad: Sun · Wed — After Maghrib · 2 hrs only",
         "whatsapp": "WhatsApp: 0314-1000717"
       }
     },
@@ -548,17 +548,17 @@
           "title": "Kidney problems",
           "summary": "Homeopathic consultation for kidney problems. General information only — not medical advice.",
           "documentTitle": "Kidney problems — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Kidney problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Kidney problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Kidney problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Homeopathic case-taking for kidney-related complaints. We discuss your symptoms, history, and reports you bring to the clinic.",
           "approach": "Consultations are private. Remedy selection follows classical homeopathy with follow-up visits when needed.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for kidney problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request kidney problems?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -574,17 +574,17 @@
           "title": "Hair problems",
           "summary": "Homeopathic consultation for hair problems. General information only — not medical advice.",
           "documentTitle": "Hair problems — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Hair problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Hair problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Hair problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Hair fall, thinning, dryness, and related scalp issues discussed in a structured consultation.",
           "approach": "We note pattern, duration, and triggers before suggesting homeopathic support alongside lifestyle advice where helpful.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for hair problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request hair problems?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -600,17 +600,17 @@
           "title": "Infertility (male & female)",
           "summary": "Homeopathic consultation for infertility (male & female). General information only — not medical advice.",
           "documentTitle": "Infertility (male & female) — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Infertility (male & female) at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Infertility (male & female) at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Infertility (male & female) — consultation at Noori Roohani Homeo Clinic",
           "overview": "Male and female infertility concerns are handled with discretion. Couples may attend together when comfortable.",
           "approach": "We review medical history and prior tests you share. Treatment plans are adjusted at follow-up — no guaranteed outcomes.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for infertility (male & female). Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request infertility (male & female)?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -626,17 +626,17 @@
           "title": "Sexual health concerns",
           "summary": "Homeopathic consultation for sexual health concerns. General information only — not medical advice.",
           "documentTitle": "Sexual health concerns — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Sexual health concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Sexual health concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Sexual health concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Sensitive sexual health matters for men and women. Sessions are confidential and conducted with respect.",
           "approach": "Often linked with stress or general health — we take a whole-person history before any remedy plan.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sexual health concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request sexual health concerns?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -652,17 +652,17 @@
           "title": "Psychological issues",
           "summary": "Homeopathic consultation for psychological issues. General information only — not medical advice.",
           "documentTitle": "Psychological issues — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Psychological issues at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Psychological issues at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Psychological issues — consultation at Noori Roohani Homeo Clinic",
           "overview": "Psychological and emotional difficulties such as anxiety, low mood, stress, or sleep disturbance.",
           "approach": "Homeopathic support complements — not replaces — urgent psychiatric care. Seek emergency help when needed.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for psychological issues. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request psychological issues?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -678,17 +678,17 @@
           "title": "Digestive problems",
           "summary": "Homeopathic consultation for digestive problems. General information only — not medical advice.",
           "documentTitle": "Digestive problems — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Digestive problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Digestive problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Digestive problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Stomach pain, acidity, bloating, irregular appetite, and other digestive complaints.",
           "approach": "Diet and routine are reviewed along with symptoms. Follow-up helps track response over time.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for digestive problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request digestive problems?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -704,17 +704,17 @@
           "title": "Joint & muscular complaints",
           "summary": "Homeopathic consultation for joint & muscular complaints. General information only — not medical advice.",
           "documentTitle": "Joint & muscular complaints — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Joint & muscular complaints at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Joint & muscular complaints at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Joint & muscular complaints — consultation at Noori Roohani Homeo Clinic",
           "overview": "Joint stiffness, muscular aches, and mobility-related complaints.",
           "approach": "We document pain pattern, aggravations, and relief factors typical of homeopathic case-taking.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for joint & muscular complaints. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request joint & muscular complaints?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -730,17 +730,17 @@
           "title": "Women's health",
           "summary": "Homeopathic consultation for women's health. General information only — not medical advice.",
           "documentTitle": "Women's health — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Women's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Women's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Women's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Women's health issues across age groups — cycles, hormones, and general wellbeing.",
           "approach": "Private consultations for female patients. Bring any recent lab reports if available.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for women's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request women's health?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -756,17 +756,17 @@
           "title": "Children's health",
           "summary": "Homeopathic consultation for children's health. General information only — not medical advice.",
           "documentTitle": "Children's health — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Children's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Children's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Children's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Children's acute and recurring complaints suitable for homeopathic assessment.",
           "approach": "Parents attend with the child. We explain remedies and follow-up clearly before you leave.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for children's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request children's health?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -782,17 +782,17 @@
           "title": "Men's health",
           "summary": "Homeopathic consultation for men's health. General information only — not medical advice.",
           "documentTitle": "Men's health — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Men's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Men's health at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Men's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Men's health including vitality, prostate-related symptoms, and general preventive care.",
           "approach": "Evening appointments at the clinic. Referral to hospital care when symptoms need urgent attention.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for men's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request men's health?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -808,17 +808,17 @@
           "title": "Skin disorders & scalp concerns",
           "summary": "Homeopathic consultation for skin disorders & scalp concerns. General information only — not medical advice.",
           "documentTitle": "Skin disorders & scalp concerns — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Skin disorders & scalp concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Skin disorders & scalp concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Skin disorders & scalp concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Support for skin disorders and scalp concerns such as itching, rash, dryness, or recurring irritation.",
           "approach": "Skin and scalp cases need careful history. We avoid online diagnosis — visit or call during clinic hours.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for skin disorders & scalp concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request skin disorders & scalp concerns?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -834,17 +834,17 @@
           "title": "Allergies",
           "summary": "Homeopathic consultation for allergies. General information only — not medical advice.",
           "documentTitle": "Allergies — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Allergies at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Allergies at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Allergies — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for allergies at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for allergies. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request allergies?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -860,17 +860,17 @@
           "title": "Asthma & respiratory",
           "summary": "Homeopathic consultation for asthma & respiratory. General information only — not medical advice.",
           "documentTitle": "Asthma & respiratory — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Asthma & respiratory at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Asthma & respiratory at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Asthma & respiratory — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for asthma & respiratory at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for asthma & respiratory. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request asthma & respiratory?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -886,17 +886,17 @@
           "title": "Migraine & headache",
           "summary": "Homeopathic consultation for migraine & headache. General information only — not medical advice.",
           "documentTitle": "Migraine & headache — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Migraine & headache at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Migraine & headache at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Migraine & headache — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for migraine & headache at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for migraine & headache. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request migraine & headache?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -912,17 +912,17 @@
           "title": "Diabetes support",
           "summary": "Homeopathic consultation for diabetes support. General information only — not medical advice.",
           "documentTitle": "Diabetes support — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Diabetes support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Diabetes support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Diabetes support — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for diabetes support at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for diabetes support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request diabetes support?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -938,17 +938,17 @@
           "title": "Blood pressure",
           "summary": "Homeopathic consultation for blood pressure. General information only — not medical advice.",
           "documentTitle": "Blood pressure — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Blood pressure at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Blood pressure at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Blood pressure — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for blood pressure at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for blood pressure. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request blood pressure?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -964,17 +964,17 @@
           "title": "Thyroid concerns",
           "summary": "Homeopathic consultation for thyroid concerns. General information only — not medical advice.",
           "documentTitle": "Thyroid concerns — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Thyroid concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Thyroid concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Thyroid concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for thyroid concerns at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for thyroid concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request thyroid concerns?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -990,17 +990,17 @@
           "title": "Weight & obesity",
           "summary": "Homeopathic consultation for weight & obesity. General information only — not medical advice.",
           "documentTitle": "Weight & obesity — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Weight & obesity at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Weight & obesity at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Weight & obesity — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for weight & obesity at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for weight & obesity. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request weight & obesity?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1016,17 +1016,17 @@
           "title": "Sleep & insomnia",
           "summary": "Homeopathic consultation for sleep & insomnia. General information only — not medical advice.",
           "documentTitle": "Sleep & insomnia — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Sleep & insomnia at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Sleep & insomnia at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Sleep & insomnia — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for sleep & insomnia at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sleep & insomnia. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request sleep & insomnia?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1042,17 +1042,17 @@
           "title": "Back pain",
           "summary": "Homeopathic consultation for back pain. General information only — not medical advice.",
           "documentTitle": "Back pain — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Back pain at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Back pain at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Back pain — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for back pain at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for back pain. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request back pain?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1068,17 +1068,17 @@
           "title": "Arthritis",
           "summary": "Homeopathic consultation for arthritis. General information only — not medical advice.",
           "documentTitle": "Arthritis — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Arthritis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Arthritis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Arthritis — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for arthritis at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for arthritis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request arthritis?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1094,17 +1094,17 @@
           "title": "Acne & skin care",
           "summary": "Homeopathic consultation for acne & skin care. General information only — not medical advice.",
           "documentTitle": "Acne & skin care — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Acne & skin care at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Acne & skin care at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Acne & skin care — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for acne & skin care at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for acne & skin care. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request acne & skin care?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1120,17 +1120,17 @@
           "title": "Eczema & psoriasis",
           "summary": "Homeopathic consultation for eczema & psoriasis. General information only — not medical advice.",
           "documentTitle": "Eczema & psoriasis — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Eczema & psoriasis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Eczema & psoriasis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Eczema & psoriasis — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for eczema & psoriasis at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for eczema & psoriasis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request eczema & psoriasis?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1146,17 +1146,17 @@
           "title": "Sinusitis",
           "summary": "Homeopathic consultation for sinusitis. General information only — not medical advice.",
           "documentTitle": "Sinusitis — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Sinusitis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Sinusitis at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Sinusitis — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for sinusitis at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sinusitis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request sinusitis?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1172,17 +1172,17 @@
           "title": "Liver problems",
           "summary": "Homeopathic consultation for liver problems. General information only — not medical advice.",
           "documentTitle": "Liver problems — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Liver problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Liver problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Liver problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for liver problems at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for liver problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request liver problems?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1198,17 +1198,17 @@
           "title": "Urinary problems",
           "summary": "Homeopathic consultation for urinary problems. General information only — not medical advice.",
           "documentTitle": "Urinary problems — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Urinary problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Urinary problems at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Urinary problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for urinary problems at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for urinary problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request urinary problems?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1224,17 +1224,17 @@
           "title": "Piles & constipation",
           "summary": "Homeopathic consultation for piles & constipation. General information only — not medical advice.",
           "documentTitle": "Piles & constipation — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Piles & constipation at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Piles & constipation at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Piles & constipation — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for piles & constipation at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for piles & constipation. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request piles & constipation?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1250,17 +1250,17 @@
           "title": "Prostate concerns",
           "summary": "Homeopathic consultation for prostate concerns. General information only — not medical advice.",
           "documentTitle": "Prostate concerns — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Prostate concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Prostate concerns at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Prostate concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for prostate concerns at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for prostate concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request prostate concerns?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1276,17 +1276,17 @@
           "title": "PCOS support",
           "summary": "Homeopathic consultation for pcos support. General information only — not medical advice.",
           "documentTitle": "PCOS support — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "PCOS support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "PCOS support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "PCOS support — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for pcos support at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for pcos support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request pcos support?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1302,17 +1302,17 @@
           "title": "General weakness",
           "summary": "Homeopathic consultation for general weakness. General information only — not medical advice.",
           "documentTitle": "General weakness — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "General weakness at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "General weakness at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "General weakness — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for general weakness at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for general weakness. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request general weakness?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1328,17 +1328,17 @@
           "title": "Immunity support",
           "summary": "Homeopathic consultation for immunity support. General information only — not medical advice.",
           "documentTitle": "Immunity support — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Immunity support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Immunity support at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Immunity support — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for immunity support at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for immunity support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request immunity support?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1354,17 +1354,17 @@
           "title": "Gout",
           "summary": "Homeopathic consultation for gout. General information only — not medical advice.",
           "documentTitle": "Gout — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Gout at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Gout at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Gout — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for gout at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for gout. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request gout?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1380,17 +1380,17 @@
           "title": "Varicose veins",
           "summary": "Homeopathic consultation for varicose veins. General information only — not medical advice.",
           "documentTitle": "Varicose veins — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Varicose veins at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Varicose veins at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Varicose veins — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for varicose veins at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for varicose veins. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request varicose veins?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1406,17 +1406,17 @@
           "title": "Fever & flu",
           "summary": "Homeopathic consultation for fever & flu. General information only — not medical advice.",
           "documentTitle": "Fever & flu — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Fever & flu at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Fever & flu at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Fever & flu — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for fever & flu at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for fever & flu. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request fever & flu?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1432,17 +1432,17 @@
           "title": "Anxiety & stress",
           "summary": "Homeopathic consultation for anxiety & stress. General information only — not medical advice.",
           "documentTitle": "Anxiety & stress — Homeopathy | Noori Roohani Homeo Clinic",
-          "metaDescription": "Anxiety & stress at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Evening consultations Sun–Thu, 7–9 PM.",
+          "metaDescription": "Anxiety & stress at Noori Roohani Homeo Clinic, Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Anxiety & stress — consultation at Noori Roohani Homeo Clinic",
           "overview": "Consultation for anxiety & stress at the clinic.",
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for anxiety & stress. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Book at Noori Roohani Homeo Clinic, Surjani Town — call 0314-1000717 or WhatsApp during Sun–Thu 7–9 PM.",
+          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
           "faq": {
             "one": {
               "q": "How do I request anxiety & stress?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1489,7 +1489,7 @@
           "title": "Roohani Ilaj",
           "summary": "Roohani Ilaj at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Roohani Ilaj | Noori Roohani Homeo Clinic",
-          "metaDescription": "Roohani Ilaj in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Roohani Ilaj in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Roohani Ilaj — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides roohani ilaj as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1499,7 +1499,7 @@
           "faq": {
             "one": {
               "q": "How do I request roohani ilaj?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1515,7 +1515,7 @@
           "title": "Istakhara",
           "summary": "Istakhara at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Istakhara | Noori Roohani Homeo Clinic",
-          "metaDescription": "Istakhara in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Istakhara in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Istakhara — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides istakhara as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1525,7 +1525,7 @@
           "faq": {
             "one": {
               "q": "How do I request istakhara?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1541,7 +1541,7 @@
           "title": "Quran teaching",
           "summary": "Quran teaching at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Quran teaching | Noori Roohani Homeo Clinic",
-          "metaDescription": "Quran teaching in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Quran teaching in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Quran teaching — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides quran teaching as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1551,7 +1551,7 @@
           "faq": {
             "one": {
               "q": "How do I request quran teaching?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1567,7 +1567,7 @@
           "title": "Madarsa",
           "summary": "Madarsa at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Madarsa | Noori Roohani Homeo Clinic",
-          "metaDescription": "Madarsa in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Madarsa in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Madarsa — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides madarsa as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1577,7 +1577,7 @@
           "faq": {
             "one": {
               "q": "How do I request madarsa?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1593,7 +1593,7 @@
           "title": "Nikah Khawan (Nikkah services)",
           "summary": "Nikah Khawan (Nikkah services) at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Nikah Khawan (Nikkah services) | Noori Roohani Homeo Clinic",
-          "metaDescription": "Nikah Khawan (Nikkah services) in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Nikah Khawan (Nikkah services) in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Nikah Khawan (Nikkah services) — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides nikah khawan (nikkah services) as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1603,7 +1603,7 @@
           "faq": {
             "one": {
               "q": "How do I request nikah khawan (nikkah services)?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1619,7 +1619,7 @@
           "title": "Free schooling / education",
           "summary": "Free schooling / education at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Free schooling / education | Noori Roohani Homeo Clinic",
-          "metaDescription": "Free schooling / education in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Free schooling / education in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Free schooling / education — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides free schooling / education as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1629,7 +1629,7 @@
           "faq": {
             "one": {
               "q": "How do I request free schooling / education?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1645,7 +1645,7 @@
           "title": "Nazim-e-Aala Ulama & Mashaikh",
           "summary": "Nazim-e-Aala Ulama & Mashaikh at Noori Roohani Homeo Clinic with respect, privacy, and community care.",
           "documentTitle": "Nazim-e-Aala Ulama & Mashaikh | Noori Roohani Homeo Clinic",
-          "metaDescription": "Nazim-e-Aala Ulama & Mashaikh in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "Nazim-e-Aala Ulama & Mashaikh in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "Nazim-e-Aala Ulama & Mashaikh — Noori Roohani Homeo Clinic",
           "overview": "Our clinic provides nazim-e-aala ulama & mashaikh as part of Roohani and community services listed on the official schedule.",
           "whatToExpect": "Call ahead to confirm timing, requirements, and whether an appointment is needed.",
@@ -1655,7 +1655,7 @@
           "faq": {
             "one": {
               "q": "How do I request nazim-e-aala ulama & mashaikh?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1671,7 +1671,7 @@
           "title": "International Research Council",
           "summary": "International Research Council with Dr. Ahmed Hassan Al-Mujadidi — Vice President, Seerat Research Foundation.",
           "documentTitle": "International Research Council | Noori Roohani Homeo Clinic",
-          "metaDescription": "International Research Council in Surjani Town, Karachi. Contact 0314-1000717 — Sun–Thu 7–9 PM.",
+          "metaDescription": "International Research Council in Surjani Town, Karachi. Surjani: Mon & Thu; Liaquatabad: Sun & Wed.",
           "imageAlt": "International Research Council — Noori Roohani Homeo Clinic",
           "overview": "Led with guidance from Dr. Ahmed Hassan Al-Mujadidi, Vice President — Seerat Research Foundation. The council advances authentic Seerah scholarship, Qur’anic sciences, Hadith, Islamic law, and classical theology with respect and academic depth.",
           "whatToExpect": "Research initiatives, mentoring for emerging scholars, and community programmes that promote an accurate understanding of the life and teachings of Prophet Muhammad ﷺ.",
@@ -1681,7 +1681,7 @@
           "faq": {
             "one": {
               "q": "How do I request international research council?",
-              "a": "Call 0314-1000717, WhatsApp, or use the contact page. Clinic hours: Sunday–Thursday, 7:00–9:00 PM."
+              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1842,7 +1842,7 @@
           "items": {
             "one": {
               "title": "Evening appointments",
-              "text": "Sunday–Thursday, 7:00–9:00 PM at Surjani Town — easy for working families."
+              "text": "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
             },
             "two": {
               "title": "Clear contact",
@@ -1885,7 +1885,7 @@
           },
           "two": {
             "q": "What are clinic hours?",
-            "a": "Sunday–Thursday, 7:00–9:00 PM. Friday and Saturday closed."
+            "a": "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours. Other days closed."
           },
           "three": {
             "q": "How do I book?",

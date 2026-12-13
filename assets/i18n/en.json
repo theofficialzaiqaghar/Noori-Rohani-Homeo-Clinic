@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours.",
+    "description": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
     "ogTitle": "Noori Roohani Homeo Clinic | Roohani Ilaj & Homeo",
-    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Surjani: Monday & Thursday | Liaquatabad: Sunday & Wednesday — after Maghrib prayer · 2 hours."
+    "ogDescription": "Noori Roohani Homeo Clinic — Roohani ilaj, homeopathy, and herbal care in Surjani Town, Karachi. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
   },
   "topbar": {
     "phone": "0314-1000717",
     "phoneAria": "Call clinic",
     "whatsapp": "WhatsApp",
     "whatsappAria": "Chat on WhatsApp",
-    "hours": "Surjani: Mon & Thu | Liaquatabad: Sun & Wed"
+    "hours": "Liaquatabad: Sun & Wed 6–9 PM | Surjani: Mon & Thu 7–9 PM"
   },
   "lang": {
     "switcher": "Language",
@@ -108,7 +108,7 @@
       "whatsapp": "0314-1000717",
       "emailLabel": "Email",
       "hoursLabel": "Clinic timings",
-      "hours": "Surjani: Mon · Thu | Liaquatabad: Sun · Wed — After Maghrib · 2 hrs only"
+      "hours": "Liaquatabad: Sun · Wed — 6:00 PM – 9:00 PM | Surjani: Mon · Thu — 7:00 PM – 9:00 PM"
     },
     "nav": {
       "quickLinks": "Footer quick links",
@@ -448,11 +448,11 @@
     "contact": {
       "label": "Get in touch",
       "title": "Tell us how we can help",
-      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Surjani: Mon & Thu | Liaquatabad: Sun & Wed). For urgent spiritual matters, please phone rather than wait on a reply.",
+      "lead": "Message or call Noori Roohani Homeo Clinic during clinic hours (Liaquatabad: Sun & Wed 6–9 PM | Surjani: Mon & Thu 7–9 PM). For urgent spiritual matters, please phone rather than wait on a reply.",
       "aside": {
         "phone": "Phone: 0314-1000717",
         "address": "Plot No. CI-05, Moon Arcade, Flat, Sector L-1, Makkah Hotel, Chai Chowrangi, Surjani Town, Karachi, Pakistan.",
-        "hours": "Surjani: Mon · Thu | Liaquatabad: Sun · Wed — After Maghrib · 2 hrs only",
+        "hours": "Liaquatabad: Sun · Wed — 6:00 PM – 9:00 PM | Surjani: Mon · Thu — 7:00 PM – 9:00 PM",
         "whatsapp": "WhatsApp: 0314-1000717"
       }
     },
@@ -552,13 +552,13 @@
           "imageAlt": "Kidney problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Homeopathic case-taking for kidney-related complaints. We discuss your symptoms, history, and reports you bring to the clinic.",
           "approach": "Consultations are private. Remedy selection follows classical homeopathy with follow-up visits when needed.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for kidney problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request kidney problems?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -578,13 +578,13 @@
           "imageAlt": "Hair problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Hair fall, thinning, dryness, and related scalp issues discussed in a structured consultation.",
           "approach": "We note pattern, duration, and triggers before suggesting homeopathic support alongside lifestyle advice where helpful.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for hair problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request hair problems?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -604,13 +604,13 @@
           "imageAlt": "Infertility (male & female) — consultation at Noori Roohani Homeo Clinic",
           "overview": "Male and female infertility concerns are handled with discretion. Couples may attend together when comfortable.",
           "approach": "We review medical history and prior tests you share. Treatment plans are adjusted at follow-up — no guaranteed outcomes.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for infertility (male & female). Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request infertility (male & female)?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -630,13 +630,13 @@
           "imageAlt": "Sexual health concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Sensitive sexual health matters for men and women. Sessions are confidential and conducted with respect.",
           "approach": "Often linked with stress or general health — we take a whole-person history before any remedy plan.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sexual health concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request sexual health concerns?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -656,13 +656,13 @@
           "imageAlt": "Psychological issues — consultation at Noori Roohani Homeo Clinic",
           "overview": "Psychological and emotional difficulties such as anxiety, low mood, stress, or sleep disturbance.",
           "approach": "Homeopathic support complements — not replaces — urgent psychiatric care. Seek emergency help when needed.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for psychological issues. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request psychological issues?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -682,13 +682,13 @@
           "imageAlt": "Digestive problems — consultation at Noori Roohani Homeo Clinic",
           "overview": "Stomach pain, acidity, bloating, irregular appetite, and other digestive complaints.",
           "approach": "Diet and routine are reviewed along with symptoms. Follow-up helps track response over time.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for digestive problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request digestive problems?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -708,13 +708,13 @@
           "imageAlt": "Joint & muscular complaints — consultation at Noori Roohani Homeo Clinic",
           "overview": "Joint stiffness, muscular aches, and mobility-related complaints.",
           "approach": "We document pain pattern, aggravations, and relief factors typical of homeopathic case-taking.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for joint & muscular complaints. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request joint & muscular complaints?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -734,13 +734,13 @@
           "imageAlt": "Women's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Women's health issues across age groups — cycles, hormones, and general wellbeing.",
           "approach": "Private consultations for female patients. Bring any recent lab reports if available.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for women's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request women's health?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -760,13 +760,13 @@
           "imageAlt": "Children's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Children's acute and recurring complaints suitable for homeopathic assessment.",
           "approach": "Parents attend with the child. We explain remedies and follow-up clearly before you leave.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for children's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request children's health?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -786,13 +786,13 @@
           "imageAlt": "Men's health — consultation at Noori Roohani Homeo Clinic",
           "overview": "Men's health including vitality, prostate-related symptoms, and general preventive care.",
           "approach": "Evening appointments at the clinic. Referral to hospital care when symptoms need urgent attention.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for men's health. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request men's health?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -812,13 +812,13 @@
           "imageAlt": "Skin disorders & scalp concerns — consultation at Noori Roohani Homeo Clinic",
           "overview": "Support for skin disorders and scalp concerns such as itching, rash, dryness, or recurring irritation.",
           "approach": "Skin and scalp cases need careful history. We avoid online diagnosis — visit or call during clinic hours.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for skin disorders & scalp concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
           "faq": {
             "one": {
               "q": "How do I request skin disorders & scalp concerns?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -840,11 +840,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for allergies. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request allergies?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -866,11 +866,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for asthma & respiratory. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request asthma & respiratory?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -892,11 +892,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for migraine & headache. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request migraine & headache?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -918,11 +918,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for diabetes support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request diabetes support?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -944,11 +944,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for blood pressure. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request blood pressure?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -970,11 +970,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for thyroid concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request thyroid concerns?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -996,11 +996,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for weight & obesity. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request weight & obesity?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1022,11 +1022,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sleep & insomnia. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request sleep & insomnia?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1048,11 +1048,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for back pain. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request back pain?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1074,11 +1074,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for arthritis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request arthritis?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1100,11 +1100,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for acne & skin care. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request acne & skin care?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1126,11 +1126,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for eczema & psoriasis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request eczema & psoriasis?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1152,11 +1152,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for sinusitis. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request sinusitis?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1178,11 +1178,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for liver problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request liver problems?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1204,11 +1204,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for urinary problems. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request urinary problems?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1230,11 +1230,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for piles & constipation. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request piles & constipation?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1256,11 +1256,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for prostate concerns. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request prostate concerns?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1282,11 +1282,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for pcos support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request pcos support?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1308,11 +1308,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for general weakness. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request general weakness?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1334,11 +1334,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for immunity support. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request immunity support?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1360,11 +1360,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for gout. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request gout?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1386,11 +1386,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for varicose veins. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request varicose veins?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1412,11 +1412,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for fever & flu. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request fever & flu?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1438,11 +1438,11 @@
           "approach": "History-led homeopathic care with follow-up when needed.",
           "whoBenefits": "Adults and families seeking a private homeopathic consultation for anxiety & stress. Suitable when you want case-based care — not emergency treatment.",
           "benefits": "Private consultation at Surjani Town; history-led remedy selection; follow-up during clinic hours; clear guidance without online diagnosis.",
-          "consult": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours.",
+          "consult": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM.",
           "faq": {
             "one": {
               "q": "How do I request anxiety & stress?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1499,7 +1499,7 @@
           "faq": {
             "one": {
               "q": "How do I request roohani ilaj?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1525,7 +1525,7 @@
           "faq": {
             "one": {
               "q": "How do I request istakhara?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1551,7 +1551,7 @@
           "faq": {
             "one": {
               "q": "How do I request quran teaching?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1577,7 +1577,7 @@
           "faq": {
             "one": {
               "q": "How do I request madarsa?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1603,7 +1603,7 @@
           "faq": {
             "one": {
               "q": "How do I request nikah khawan (nikkah services)?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1629,7 +1629,7 @@
           "faq": {
             "one": {
               "q": "How do I request free schooling / education?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1655,7 +1655,7 @@
           "faq": {
             "one": {
               "q": "How do I request nazim-e-aala ulama & mashaikh?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1681,7 +1681,7 @@
           "faq": {
             "one": {
               "q": "How do I request international research council?",
-              "a": "Call 0314-1000717 or WhatsApp. Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "a": "Call 0314-1000717 or WhatsApp. Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "q": "Is this medical advice on the website?",
@@ -1842,7 +1842,7 @@
           "items": {
             "one": {
               "title": "Evening appointments",
-              "text": "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours."
+              "text": "Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM."
             },
             "two": {
               "title": "Clear contact",
@@ -1885,7 +1885,7 @@
           },
           "two": {
             "q": "What are clinic hours?",
-            "a": "Surjani: Monday & Thursday; Liaquatabad: Sunday & Wednesday — after Maghrib, 2 hours. Other days closed."
+            "a": "Liaquatabad: Sunday & Wednesday — 6 PM–9 PM | Surjani: Monday & Thursday — 7 PM–9 PM. Other days closed."
           },
           "three": {
             "q": "How do I book?",
